@@ -2,7 +2,7 @@
 
 Working on RL systems at [Modal Labs](https://modal.com/), and contributing to [miles](https://github.com/radixark/miles), [slime](https://github.com/THUDM/slime), and [sglang](https://github.com/sgl-project/sglang). I think AI will evolve in a more spatially distributed way, closer to [compute islands](https://www.coreauto.com/hitchhikers-guide-to-training-on-compute-islands) than one giant cluster, which motivated [Stitch](https://github.com/modal-projects/stitch), [cross-datacenter RL](https://www.youtube.com/watch?v=maRzp4kImJ4), and [mixed-precision samplers](https://modal.com/blog/toward-rl-on-mixed-precision-mixed-accelerator-samplers).
 
-Beyond infra, two things I keep coming back to: how to verify reliably once things scale, and not anthropomorphizing models, viewing them as independent rather than human mirrors and thinking about how we coexist.
+Beyond infra, two things stay on my mind. First, how to verify reliably once things scale. Second, not taking human cognition as the measure of intelligence: seeing models as something independent, and figuring out how we coexist.
 
 Previously Amazon AGI SF Lab, Cornell Tech, and UC San Diego.
 
